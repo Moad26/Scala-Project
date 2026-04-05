@@ -1,0 +1,19 @@
+# 1. Data (Never commit large datasets or output files)
+data/output/*
+!data/output/.gitkeep
+
+# 2. Compiled Jars (These are generated locally by SBT)
+jars/*.jar
+spark-job/target/
+spark-job/project/target/
+
+# 3. IDE and Build Tool hidden folders (These are specific to YOUR machine)
+.metals/
+.bsp/
+.bloop/
+.scala-build/
+.vscode/
+
+# 4. Airflow logs/temp files (if they get generated locally)
+logs/
+airflow-webserver.pid
